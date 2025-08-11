@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa con botón</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+        .btn {
+            display: inline-block;
+            margin: 20px;
+            padding: 15px 25px;
+            background: linear-gradient(45deg, #ff512f, #dd2476);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.4s ease;
+        }
+        .btn:hover {
+            background: linear-gradient(45deg, #dd2476, #ff512f);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Mapa turístico</h2>
+
+    <!-- Mapa incrustado -->
+    <iframe src="https://www.google.com/maps/d/embed?mid=1cmWdWyn1MIKzQfgmlxcoELHSCNhWjJ4&ehbc=2E312F"></iframe>
+    
+    <!-- Botón con degradado -->
+    <a href="https://qronostour.github.io/MercaQR/Qronostour/" target="_blank" class="btn">Conoce su historia</a>
+
+</body>
+</html>
